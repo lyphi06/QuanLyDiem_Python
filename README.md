@@ -45,4 +45,5 @@ Tệp `data/sinhvien.csv` sử dụng các cột:
 ## 7. Thông tin tác giả
 - Họ tên: Lý Đình Phi
 - Mã sinh viên: 2400682
-- Lớp: K4828-CNTT1
+- Lớp: K4828_CNTT1
+Dự án được xây dựng và kiểm thử trên môi trường Ubuntu Linux với Python 3
